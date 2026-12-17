@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "所有有限二群都在这一条件处被排除。",
+      "clause": "infinite",
+      "conclusion": "目标要找到这样的群，也允许严格否定其存在。",
+      "definitions": "Infinite G 表示群的底集不能是有限集。",
+      "dependencies": "有限生成群的元素是有限字，可在可数类型中实现。",
+      "hypotheses": "无穷性与其余四项要求施加于同一个群。",
+      "nonvacuity": "即使有限群满足局部有限条件，也不能直接用作见证。",
+      "quantifiers": "存在一个类型及其群结构，要求该类型本身无限。",
+      "scope_and_credit": "题号十五点六十八的无限性要求出自 Olshanskii。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集只生成平凡群，与无限性不能同时成立。",
+      "clause": "generators",
+      "conclusion": "没有要求固定生成元个数，符合原问题的范围。",
+      "definitions": "闭包等于顶子群说明该集合群生成所有元素。",
+      "dependencies": "使用 Subgroup.closure 的生成子群语义。",
+      "hypotheses": "有限性限制生成集合的规模，并不限制字长。",
+      "nonvacuity": "无限生成的局部有限二群不会满足这一条件。",
+      "quantifiers": "在选定群内存在一个生成全群的有限子集。",
+      "scope_and_credit": "题面未附加二生成或有限表示等更强限制。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零次幂等于一，因此单位元也符合条件。",
+      "clause": "two",
+      "conclusion": "所有元素的阶只能包含素因子二，单位元也允许。",
+      "definitions": "IsPGroup 在素数二处等价于元素阶为二的幂。",
+      "dependencies": "所用等价可查 Mathlib 中 IsPGroup.iff_orderOf。",
+      "hypotheses": "无需假设群有限，定义对这里的无限群有效。",
+      "nonvacuity": "有奇素数阶元素的群纵有有限幂指数仍被排除。",
+      "quantifiers": "对每个群元素允许分别选择一个自然数指数。",
+      "scope_and_credit": "Ersoy 的充分大素数假设不能直接应用于二。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零次幂恒为单位元，正性排除了这个平凡选择。",
+      "clause": "bound",
+      "conclusion": "存在一个共同倍数就足够，无须指定最小值。",
+      "definitions": "所有元素的同一次幂为单位元即有共同有限幂指数。",
+      "dependencies": "阶整除幂次等价于该次幂为一，支撑中文说明。",
+      "hypotheses": "在二群条件以外单独保留括号提出的全局约束。",
+      "nonvacuity": "允许每个元素的阶分别有限并不能给出公共倍数。",
+      "quantifiers": "统一选取正整数后再量化所有元素，次序正确。",
+      "scope_and_credit": "Coulon 的自由 Burnside 群结论没有保证所有真子群局部有限。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡子群也纳入检查，满足有限闭包条件。",
+      "clause": "proper",
+      "conclusion": "公理要求每个真子群有局部有限性质。",
+      "definitions": "不等于顶子群即表示在全群内严格真包含。",
+      "dependencies": "子群作为类型继承原群运算，闭包在子群内部计算。",
+      "hypotheses": "无需正规性、有限指数或极大性等额外前提。",
+      "nonvacuity": "若纳入全群，有限生成及局部有限将迫使群有限。",
+      "quantifiers": "对所有子群逐一量化，排除且只排除全群。",
+      "scope_and_credit": "原文没有将要求加强为真子群本身必须有限。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "空集的闭包是平凡子群，自动满足有限性。",
+      "clause": "local",
+      "conclusion": "在子群内生成的子群正好实现局部有限定义。",
+      "definitions": "局部有限意为任意有限生成子群都是有限群。",
+      "dependencies": "Finite 施加于生成闭包的底类型，从而覆盖全部元素。",
+      "hypotheses": "子集的有限性作为前件，结论要求生成闭包有限。",
+      "nonvacuity": "只核对单元素不够，多元素生成的子群同样受检。",
+      "quantifiers": "固定真子群后，对其所有有限子集量化。",
+      "scope_and_credit": "这条解释落实第二行的局部有限要求，没有另立新猜想。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bbb9c9bf7f93347c3c1cd1f13c81a2f4497ef41e575a85bc9cd61c31f5260678",
+  "repository": "lean4human/L4H-20261217-131621-56B1-LocallyFiniteProperSubgroups",
+  "reviewer_operation": "site-review-PWq8BRXJqPGQEnmQImdpQduKzzoM0-ww-mhG30bas2g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原始目录只有 Olshanskii 第十五卷第六十八题一问。核对存在量词下同一个群的无限性、有限生成性、二群条件和括号中的统一有限幂指数，再在每个真子群内部检查每个有限子集的生成闭包。题后只有署名，没有另列问题或解答。",
+  "source_digest": "3ff53d36062a9a40d40732664204b26cb4232a8fb848d5725a9b2e32da25b75c",
+  "target_id": "proposition"
+}
