@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-131621-56B1-LocallyFiniteProperSubgroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9182f184f0c598463adc272ffb7be7ee7fbc87d9c75040aed2b6a90da2ad239a",
+      "source": {
+        "revision": "94c93b2d7c151125e15d57e2d5cbcd3f5e264625",
+        "path": "README.md",
+        "sha256": "3ff53d36062a9a40d40732664204b26cb4232a8fb848d5725a9b2e32da25b75c",
+        "authors": [
+          "A. Yu. Olshanskii"
+        ],
+        "locator": "ConjectureBench, kourovka-main-15-068, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "A. Yu. Olshanskii posed Problem 15.68 in the Kourovka Notebook. Bespoke Labs supplies the single entry in ConjectureBench. Coulon studies infinite groups of even exponent. Ersoy gives related examples for sufficiently large primes."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite finitely generated $2$-group of finite exponent in which every proper subgroup is locally finite?",
+          "title": "Can all proper subgroups of an infinite finitely generated 2-group of finite exponent be locally finite?",
+          "value": "This asks whether failure of local finiteness can be confined to the whole group in the finitely generated case with exponent a power of two."
+        },
+        "zh": {
+          "statement": "是否存在一个无限的、有限生成的二群，其幂指数有限，并且每个真子群都局部有限？",
+          "title": "是否存在有限生成的无限二群，幂指数有限且所有真子群都局部有限？",
+          "value": "这一问要判明，在幂指数为二的幂的有限生成群中，能否只有全群不满足局部有限性。"
+        }
+      }
+    }
+  }
 }
