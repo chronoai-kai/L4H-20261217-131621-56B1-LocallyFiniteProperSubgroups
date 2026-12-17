@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9182f184f0c598463adc272ffb7be7ee7fbc87d9c75040aed2b6a90da2ad239a",
-      "source": {
-        "revision": "94c93b2d7c151125e15d57e2d5cbcd3f5e264625",
-        "path": "README.md",
-        "sha256": "3ff53d36062a9a40d40732664204b26cb4232a8fb848d5725a9b2e32da25b75c",
-        "authors": [
-          "A. Yu. Olshanskii"
-        ],
-        "locator": "ConjectureBench, kourovka-main-15-068, statement.text, lines 1 and 2 before the signature",
-        "prior_credit": "A. Yu. Olshanskii posed Problem 15.68 in the Kourovka Notebook. Bespoke Labs supplies the single entry in ConjectureBench. Coulon studies infinite groups of even exponent. Ersoy gives related examples for sufficiently large primes."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist an infinite finitely generated $2$-group of finite exponent in which every proper subgroup is locally finite?",
@@ -35,7 +23,43 @@
           "title": "是否存在有限生成的无限二群，幂指数有限且所有真子群都局部有限？",
           "value": "这一问要判明，在幂指数为二的幂的有限生成群中，能否只有全群不满足局部有限性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The trivial subgroup is included. A proper subgroup can be infinite and infinitely generated. Zero is excluded as the common exponent. The finite generating set need not have a specified size.",
+        "correspondence": {
+          "conclusion": "Does there exist an infinite finitely generated $2$-group of finite exponent in which every proper subgroup is locally finite?",
+          "correspondence": "The existential quantifier chooses a group and a finite generating set. For each subgroup different from the top subgroup, every finite subset must have finite closure in that subgroup. This is local finiteness, which allows the subgroup itself to be infinite.",
+          "definitions": "IsPGroup gives the elementwise condition. The positive integer n is chosen once and works for the whole group. The closure of a set in a subgroup is its algebraic span under group operations.",
+          "hypotheses": "Each element has order a power of two. One positive integer $n$ must satisfy $g^n=1$ for every element $g$ of the group. Every finite subset of each proper subgroup must generate a finite subgroup.",
+          "reviewer": "site-review-PWq8BRXJqPGQEnmQImdpQduKzzoM0-ww-mhG30bas2g",
+          "scope": "The finite exponent condition in parentheses is imposed. All proper subgroups are included, with no normality or finite index requirement.",
+          "source_statement": "Does there exist an infinite finitely generated 2-group (of finite exponent) all\nof whose proper subgroups are locally finite?"
+        },
+        "dependencies": "Mathlib IsPGroup, Infinite, Subgroup.closure, Set.Finite and Finite.",
+        "domains": "Abstract groups. The carrier can be taken in Type since every finitely generated group is countable.",
+        "evidence": {
+          "audit_sha256": "3003cc38e49b7e6011ccbc2522e397ef8cbefd612170a5fd8343ff5616bc5707",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bbb9c9bf7f93347c3c1cd1f13c81a2f4497ef41e575a85bc9cd61c31f5260678"
+        },
+        "nonvacuity": "Free Burnside groups of rank two and sufficiently large power-of-two exponent meet the infinitude, generation and exponent requirements. This leaves the restriction on proper subgroups.",
+        "preparer": "site-publication-94c93b2d7c151125e15d57e2d5cbcd3f5e264625",
+        "reviewer": "site-review-PWq8BRXJqPGQEnmQImdpQduKzzoM0-ww-mhG30bas2g",
+        "source_sha256": "3ff53d36062a9a40d40732664204b26cb4232a8fb848d5725a9b2e32da25b75c",
+        "target_digest": "9182f184f0c598463adc272ffb7be7ee7fbc87d9c75040aed2b6a90da2ad239a"
+      },
+      "source": {
+        "authors": [
+          "A. Yu. Olshanskii"
+        ],
+        "locator": "ConjectureBench, kourovka-main-15-068, statement.text, lines 1 and 2 before the signature",
+        "path": "README.md",
+        "prior_credit": "A. Yu. Olshanskii posed Problem 15.68 in the Kourovka Notebook. Bespoke Labs supplies the single entry in ConjectureBench. Coulon studies infinite groups of even exponent. Ersoy gives related examples for sufficiently large primes.",
+        "revision": "94c93b2d7c151125e15d57e2d5cbcd3f5e264625",
+        "sha256": "3ff53d36062a9a40d40732664204b26cb4232a8fb848d5725a9b2e32da25b75c"
+      },
+      "state": "ready",
+      "target_digest": "9182f184f0c598463adc272ffb7be7ee7fbc87d9c75040aed2b6a90da2ad239a"
     }
   }
 }
